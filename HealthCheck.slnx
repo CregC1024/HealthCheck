@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="HealthCheck/HealthCheck.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="HealthCheckAPI2/HealthCheckAPI2.csproj" />
+</Solution>
